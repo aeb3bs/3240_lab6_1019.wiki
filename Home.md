@@ -1,5 +1,6 @@
 Welcome to the 3240_lab6_1019 wiki!
 
+[Alberto's Not-so-rad Page](https://github.com/aeb3bs/3240_lab6_1019/wiki/Alberto's-Rad-Page)
 
 # markdown
 
