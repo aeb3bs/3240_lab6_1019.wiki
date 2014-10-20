@@ -7,12 +7,13 @@ Welcome to the 3240_lab6_1019 wiki!
 
 ### markdown
 
-1. a list
-2. these
-3. are 
-4. items
-5. in 
-6. a 
-7. list
+a list
+=======
+1.  these
+2.  are 
+3.  items
+4.  in 
+5.  a 
+6.  list
 
 Author: Chris Grochmal
